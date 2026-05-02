@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+dashboard/node_modules/
+uploads 
+
+# Environment Variables (Bahut zaroori!)
+.env
+server/.env
+client/.env
+
+# Build folders
+dist/
+build/
+
+# Debug logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
